@@ -6,12 +6,6 @@ Turn any long-form lecture, podcast, or mentorship session into a week's worth o
 
 ---
 
-## 🎥 Demo Video
-
-> 📹 **[Watch the demo here →](YOUR_GOOGLE_DRIVE_LINK_HERE)**  
-> *(Replace with your screen-recording link before submitting)*
-
----
 
 ## ✨ What it does
 
@@ -144,10 +138,6 @@ The hook is rendered via FFmpeg's `drawtext` filter at the top of the frame for 
 
 ---
 
-## 📄 License
 
-MIT License — see [LICENSE](LICENSE) for details.
-
----
 
 *Built with ❤️ for the UnsaidTalks × AttentionX AI Hackathon.*
